@@ -64,3 +64,30 @@ Não foram implementadas funcionalidades nem realizados testes de execução nes
 ### Limitações e próximos passos
 
 Permanecem em aberto a política de transferência de propriedade, a infraestrutura de alojamento, a estratégia detalhada de sessão, os limiares dos alertas e as funcionalidades condicionadas à viabilidade técnica. A próxima etapa consiste na identificação e modelação dos casos de uso.
+
+## 11 de dezembro de 2026 | Modelação dos casos de uso
+
+### Objetivo
+
+Representar os intervenientes e as operações previstas para o âmbito inicial de DAM, estabelecendo uma ligação com os requisitos identificados anteriormente.
+
+### Trabalho realizado
+
+Foi elaborado o catálogo preliminar de casos de uso, com descrição dos fluxos principais e alternativos das operações mais relevantes. Foram produzidas duas vistas UML complementares e os respetivos ficheiros editáveis e exportações vetoriais. Foram também analisados dois documentos exploratórios anteriores do projeto final, sem os assumir como especificações aprovadas.
+
+### Decisões
+
+A fronteira do sistema inclui a aplicação Android e o backend. O simulador é um interveniente externo. Os papéis de proprietário e convidado são relativos ao dispositivo. Os operadores postais, a abertura física e a integração com o serviço de identidades permanecem fora do âmbito inicial. A orientação futura privilegia as identidades dos utilizadores. A revisão do RF-033 e da RN-012 não altera os casos de uso essenciais nem os diagramas produzidos.
+
+### Validação documental
+
+- [ ] Rever a coerência dos casos de uso e dos diagramas.
+- [ ] Confirmar a correspondência com a versão aprovada dos requisitos.
+- [ ] Confirmar a abertura e a legibilidade dos diagramas no Draw.io.
+- [ ] Registar a data efetiva da revisão e as alterações realizadas.
+
+A modelação foi elaborada em 11 de dezembro. A validação documental permanece por registar. Não foram realizadas alterações ao código nem testes de execução nesta etapa.
+
+### Limitações e próximos passos
+
+A política de remoção, a transferência de propriedade e a estratégia de sessão permanecem por definir. A etapa seguinte consiste na modelação da arquitetura e das interfaces entre componentes.

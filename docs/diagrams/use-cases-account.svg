@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="770" viewBox="0 0 1000 770">
+<rect width="1000" height="770" fill="white"/>
+<text x="30" y="43" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#172536">Conta e utilização geral</text>
+<rect x="220" y="75" width="560" height="635" fill="white" stroke="#40546A" stroke-width="1.6"/><text x="500.0" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#172536">SMART-MAIL-IoT · Sistema DAM (Android e backend)</text>
+<path d="M 133.0 254 L 265.0 152.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 133.0 254 L 265.0 252.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 133.0 254 L 390.0 352.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 740.0 147.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 610.0 352.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 740.0 252.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 740.0 457.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 740.0 557.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<path d="M 887.0 389 L 740.0 652.5" stroke="#64748B" stroke-width="1.2" fill="none"/>
+<g stroke="#334155" fill="white" stroke-width="2"><circle cx="115.0" cy="230" r="10"/><path d="M 115.0 240 V 266 M 97.0 253 H 133.0 M 100.0 285 L 115.0 266 L 130.0 285" fill="none"/></g>
+<text x="115.0" y="303" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#172536">Visitante</text>
+<g stroke="#334155" fill="white" stroke-width="2"><circle cx="905.0" cy="365" r="10"/><path d="M 905.0 375 V 401 M 887.0 388 H 923.0 M 890.0 420 L 905.0 401 L 920.0 420" fill="none"/></g>
+<text x="905.0" y="438" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#172536">Utilizador</text>
+<text x="905.0" y="454" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#172536">autenticado</text>
+<ellipse cx="375.0" cy="152.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="375.0" y="148.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-01</text><text x="375.0" y="166.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Criar conta</text>
+<ellipse cx="375.0" cy="252.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="375.0" y="248.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-02</text><text x="375.0" y="266.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Iniciar sessão</text>
+<ellipse cx="500.0" cy="352.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="500.0" y="348.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-04</text><text x="500.0" y="366.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Consultar informação académica</text>
+<ellipse cx="630.0" cy="147.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="630.0" y="143.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-03</text><text x="630.0" y="161.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Terminar sessão</text>
+<ellipse cx="630.0" cy="252.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="630.0" y="248.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-05</text><text x="630.0" y="266.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Gerir perfil e preferências</text>
+<ellipse cx="630.0" cy="457.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="630.0" y="453.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-06</text><text x="630.0" y="471.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Consultar guia</text>
+<ellipse cx="630.0" cy="557.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="630.0" y="553.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-07</text><text x="630.0" y="571.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Consultar dispositivos</text>
+<ellipse cx="630.0" cy="652.5" rx="110.0" ry="32.5" fill="#F0F5F9" stroke="#48617A" stroke-width="1.4"/>
+<text x="630.0" y="648.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#172536">UC-08</text><text x="630.0" y="666.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#172536">Associar dispositivo</text>
+<text x="500.0" y="754" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#475569">Modelo preliminar · Associações de participação · Não representa funcionalidades implementadas</text></svg>
