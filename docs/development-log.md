@@ -33,3 +33,34 @@ As verificações seguintes permanecem por confirmar neste registo. Os resultado
 Ainda não existem funcionalidades específicas da aplicação, backend, contrato da API, modelo de dados definitivo nem integração com dispositivos. A configuração efetiva do projeto Android, os resultados de compilação e os prazos oficiais carecem de confirmação.
 
 A próxima etapa consiste em especificar os requisitos funcionais e não funcionais, com critérios de aceitação e correspondência com as regras de avaliação de DAM.
+
+## 11 de dezembro de 2026 | Especificação inicial de requisitos
+
+### Objetivo
+
+Formalizar os comportamentos esperados da aplicação e das componentes de suporte, identificando requisitos verificáveis e as respetivas prioridades.
+
+### Trabalho realizado
+
+Após a etapa de planeamento inicial, foi elaborada a especificação preliminar de requisitos funcionais, requisitos não funcionais e regras de negócio. O documento inclui critérios de aceitação e uma correspondência preliminar com as exigências de avaliação da unidade curricular de DAM.
+
+### Decisões
+
+Foram distinguidas as funcionalidades essenciais, as funcionalidades complementares e as possibilidades de evolução para o projeto final. A aplicação deverá permanecer independente da integração com a blockchain e do protótipo físico durante a avaliação inicial. A utilização do simulador permitirá testar a comunicação efetiva com a API.
+
+### Revisão da identidade digital
+
+Durante o planeamento, foi reconsiderada a associação das identidades digitais aos dispositivos. Privilegia-se agora a associação aos utilizadores, em coerência com a prova de conceito Smart Mail Identity. A especificação na versão 0.2 revê o RF-033 e a RN-012, mantendo a prioridade P3 e a independência das funcionalidades essenciais de DAM. A associação entre conta e identidade criptográfica, a proteção das chaves e a integração Java/Python serão definidas posteriormente. Os dispositivos mantêm a necessidade de autenticação própria perante o backend.
+
+### Validação documental
+
+- [ ] Rever os requisitos e as prioridades no âmbito da equipa.
+- [ ] Confirmar a correspondência com a visão do projeto e as regras de avaliação.
+- [ ] Verificar os identificadores e a existência de critérios de aceitação verificáveis.
+- [ ] Registar as alterações resultantes da revisão, caso existam.
+
+Não foram implementadas funcionalidades nem realizados testes de execução nesta etapa. Os resultados da revisão permanecem por registar.
+
+### Limitações e próximos passos
+
+Permanecem em aberto a política de transferência de propriedade, a infraestrutura de alojamento, a estratégia detalhada de sessão, os limiares dos alertas e as funcionalidades condicionadas à viabilidade técnica. A próxima etapa consiste na identificação e modelação dos casos de uso.
