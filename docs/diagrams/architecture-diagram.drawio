@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device">
+  <diagram id="architecture-dam" name="DAM">
+    <mxGraphModel dx="1200" dy="680" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="680" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Arquitetura funcional de DAM" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=30;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Componentes previstos para a avaliação inicial" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=16;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="68" width="1140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" style="rounded=1;arcSize=8;fillColor=#F7F9FC;strokeColor=#A8B5C4;dashed=1;dashPattern=6 4;strokeWidth=1.5;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="125" width="1100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary_title" value="Núcleo lógico da solução DAM" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=17;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="65" y="138" width="1070" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="android" value="Aplicação Android&#10;Kotlin · XML · Data Binding&#10;Interface e Retrofit&#10;Preferências locais" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F6EEDD;strokeColor=#B59659;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="215" width="275" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" value="Backend FastAPI&#10;Python&#10;Autenticação e autorização&#10;Gestão de eventos e alertas" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#E6F3EE;strokeColor=#659985;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="465" y="215" width="270" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="PostgreSQL&#10;Persistência relacional&#10;Contas, dispositivos,&#10;permissões e eventos" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#E8EFF8;strokeColor=#7897BD;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="215" width="275" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="sim" value="Simulador IoT&#10;Python em consola&#10;Eventos e estados de ensaio" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F1F4F7;strokeColor=#91A0AF;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="465" y="510" width="270" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="android" target="backend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1label" value="REST / HTTPS" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="310" y="252" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="backend" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2label" value="SQL" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="690" y="252" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="sim" target="backend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3label" value="REST / HTTPS" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="579" y="459" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" value="Setas indicam a iniciação dos pedidos. Respostas pela mesma ligação. Arquitetura proposta, não implementada." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=14;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="638" width="1120" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="architecture-project" name="Projeto final">
+    <mxGraphModel dx="1200" dy="680" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="680" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Evolução para o projeto final" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=30;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Integrações futuras representadas por ligações tracejadas" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=16;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="68" width="1140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" style="rounded=1;arcSize=8;fillColor=#F7F9FC;strokeColor=#A8B5C4;dashed=1;dashPattern=6 4;strokeWidth=1.5;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="125" width="1100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary_title" value="Núcleo lógico da solução DAM" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=17;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="65" y="138" width="1070" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="android" value="Aplicação Android&#10;Kotlin · XML · Data Binding&#10;Interface e Retrofit&#10;Preferências locais" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F6EEDD;strokeColor=#B59659;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="215" width="275" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" value="Backend FastAPI&#10;Python&#10;Autenticação e autorização&#10;Gestão de eventos e alertas" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#E6F3EE;strokeColor=#659985;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="465" y="215" width="270" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="PostgreSQL&#10;Persistência relacional&#10;Contas, dispositivos,&#10;permissões e eventos" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#E8EFF8;strokeColor=#7897BD;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="215" width="275" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="sim" value="Simulador IoT&#10;Python em consola&#10;Eventos de ensaio" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F1F4F7;strokeColor=#91A0AF;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="510" width="275" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="iot" value="Dispositivo físico&#10;Sensores e firmware&#10;Tecnologias por validar" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F1F4F7;strokeColor=#91A0AF;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="465" y="510" width="270" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="identity" value="Smart Mail Identity&#10;Java · PoA · Ed25519&#10;Identidades dos utilizadores" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#F0EAF7;strokeColor=#9D86BB;strokeWidth=1.5;fontColor=#23354A;fontSize=17;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="510" width="275" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="android" target="backend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1label" value="REST / HTTPS" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="310" y="252" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="backend" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2label" value="SQL" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="690" y="252" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;exitX=0.5;exitY=0;entryX=0.16666666666666666;entryY=1;" edge="1" parent="1" source="sim" target="backend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="217.5" y="460" />
+              <mxPoint x="510" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3label" value="REST / HTTPS" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="428" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;dashed=1;dashPattern=7 5;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="iot" target="backend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4label" value="Interface IoT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="565" y="463" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=1.7;dashed=1;dashPattern=7 5;exitX=0.8333333333333334;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="backend" target="identity">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="460" />
+              <mxPoint x="982.5" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5label" value="Interface por definir" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=13;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="755" y="428" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" value="Setas indicam a iniciação dos pedidos. Respostas pela mesma ligação. Arquitetura proposta, não implementada." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#23354A;fontSize=14;fontStyle=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="638" width="1120" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

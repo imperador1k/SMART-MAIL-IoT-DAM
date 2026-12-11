@@ -91,3 +91,30 @@ A modelação foi elaborada em 11 de dezembro. A validação documental permanec
 ### Limitações e próximos passos
 
 A política de remoção, a transferência de propriedade e a estratégia de sessão permanecem por definir. A etapa seguinte consiste na modelação da arquitetura e das interfaces entre componentes.
+
+## 11 de dezembro de 2026 | Arquitetura e decisões técnicas
+
+### Objetivo
+
+Definir a separação de responsabilidades, as interfaces e as fronteiras de confiança do SMART-MAIL-IoT, preservando a autonomia da aplicação de DAM.
+
+### Trabalho realizado
+
+Foi definida a arquitetura preliminar de DAM e a evolução prevista para o projeto final. Foram elaboradas duas vistas de componentes, com fonte editável em Draw.io e exportações vetoriais. Foram elaborados quatro registos de decisões arquitetónicas relativos à organização dos componentes, abordagem Android, backend e persistência e autenticação.
+
+### Decisões
+
+A arquitetura mantém Kotlin, XML e Data Binding na aplicação, Python e FastAPI no backend, PostgreSQL na persistência e um simulador em consola. A aplicação comunica exclusivamente com o backend para operações remotas. Prevê-se JWT para as contas e autenticação própria dos dispositivos. A integração Java de identidades dos utilizadores permanece condicionada e independente do funcionamento essencial de DAM. A estratégia inicial de sessão em memória constitui uma opção preliminar, ainda por implementar.
+
+### Validação documental
+
+- [ ] Rever a coerência da arquitetura e dos quatro ADR.
+- [ ] Confirmar a correspondência com os requisitos e casos de uso revistos.
+- [ ] Abrir as duas páginas do diagrama no Draw.io e verificar as ligações e a legibilidade.
+- [ ] Registar a data efetiva de revisão e as alterações acordadas.
+
+Não foram realizadas alterações ao código, testes de execução ou implantação de serviços nesta etapa. A validação documental permanece por registar.
+
+### Limitações e próximos passos
+
+O alojamento, o contrato da API, a política de remoção e transferência, a gestão detalhada de sessão, o provisionamento de dispositivos e a integração Java/Python permanecem por definir. A etapa seguinte consiste na modelação conceptual dos dados e validação das cardinalidades e regras de negócio.

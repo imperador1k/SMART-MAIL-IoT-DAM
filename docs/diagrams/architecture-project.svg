@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#526579"/></marker></defs>
+<rect width="1200" height="680" fill="white"/>
+<text x="600.0" y="52.5" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#23354A">Evolução para o projeto final</text>
+<text x="600.0" y="88.6" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#23354A">Integrações futuras representadas por ligações tracejadas</text>
+<rect x="50" y="125" width="1100" height="300" rx="13" fill="#F7F9FC" stroke="#A8B5C4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="600.0" y="158.95" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#23354A">Núcleo lógico da solução DAM</text>
+<rect x="80" y="215" width="275" height="145" rx="12" fill="#F6EEDD" stroke="#B59659" stroke-width="1.5"/>
+<text x="217.5" y="249.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">Aplicação Android</text>
+<text x="217.5" y="273.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Kotlin · XML · Data Binding</text>
+<text x="217.5" y="295.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Interface e Retrofit</text>
+<text x="217.5" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Preferências locais</text>
+<rect x="465" y="215" width="270" height="145" rx="12" fill="#E6F3EE" stroke="#659985" stroke-width="1.5"/>
+<text x="600.0" y="249.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">Backend FastAPI</text>
+<text x="600.0" y="273.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Python</text>
+<text x="600.0" y="295.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Autenticação e autorização</text>
+<text x="600.0" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Gestão de eventos e alertas</text>
+<rect x="845" y="215" width="275" height="145" rx="12" fill="#E8EFF8" stroke="#7897BD" stroke-width="1.5"/>
+<text x="982.5" y="249.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">PostgreSQL</text>
+<text x="982.5" y="273.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Persistência relacional</text>
+<text x="982.5" y="295.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Contas, dispositivos,</text>
+<text x="982.5" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">permissões e eventos</text>
+<rect x="80" y="510" width="275" height="108" rx="12" fill="#F1F4F7" stroke="#91A0AF" stroke-width="1.5"/>
+<text x="217.5" y="537.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">Simulador IoT</text>
+<text x="217.5" y="561.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Python em consola</text>
+<text x="217.5" y="583.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Eventos de ensaio</text>
+<rect x="465" y="510" width="270" height="108" rx="12" fill="#F1F4F7" stroke="#91A0AF" stroke-width="1.5"/>
+<text x="600.0" y="537.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">Dispositivo físico</text>
+<text x="600.0" y="561.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Sensores e firmware</text>
+<text x="600.0" y="583.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Tecnologias por validar</text>
+<rect x="845" y="510" width="275" height="108" rx="12" fill="#F0EAF7" stroke="#9D86BB" stroke-width="1.5"/>
+<text x="982.5" y="537.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#23354A">Smart Mail Identity</text>
+<text x="982.5" y="561.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Java · PoA · Ed25519</text>
+<text x="982.5" y="583.0" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#23354A">Identidades dos utilizadores</text>
+<polyline points="355,287 465,287" fill="none" stroke="#526579" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="410.0" y="269.55" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#23354A">REST / HTTPS</text>
+<polyline points="735,287 845,287" fill="none" stroke="#526579" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="790.0" y="269.55" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#23354A">SQL</text>
+<polyline points="217.5,510 217.5,460 510,460 510,360" fill="none" stroke="#526579" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="340.0" y="445.55" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#23354A">REST / HTTPS</text>
+<polyline points="600,510 600,360" fill="none" stroke="#526579" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<text x="665.0" y="480.55" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#23354A">Interface IoT</text>
+<polyline points="690,360 690,460 982.5,460 982.5,510" fill="none" stroke="#526579" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<text x="855.0" y="445.55" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#23354A">Interface por definir</text>
+<text x="600.0" y="656.9" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#23354A">Setas indicam a iniciação dos pedidos. Respostas pela mesma ligação. Arquitetura proposta, não implementada.</text>
+</svg>
