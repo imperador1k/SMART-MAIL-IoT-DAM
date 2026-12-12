@@ -119,7 +119,7 @@ Não foram realizadas alterações ao código, testes de execução ou implanta�
 
 O alojamento, o contrato da API, a política de remoção e transferência, a gestão detalhada de sessão, o provisionamento de dispositivos e a integração Java/Python permanecem por definir. A etapa seguinte consiste na modelação conceptual dos dados e validação das cardinalidades e regras de negócio.
 
-## 12 de dezembro de 2026 | Modelo conceptual de dados
+## 11 de dezembro de 2026 | Modelo conceptual de dados
 
 ### Objetivo
 
@@ -145,3 +145,30 @@ Não foram criadas tabelas nem realizadas operações de persistência nesta eta
 ### Limitações e próximos passos
 
 A transferência de propriedade, a visibilidade histórica, a ordenação dos eventos e as políticas de credenciais e sessão carecem de definição. A etapa seguinte consiste na transformação do modelo conceptual para o modelo relacional, incluindo chaves primárias, chaves estrangeiras, restrições de integridade e análise da normalização.
+
+## 12 de dezembro de 2026 | Modelo relacional e referências académicas
+
+### Objetivo
+
+Transformar o modelo conceptual numa especificação relacional adequada ao PostgreSQL e melhorar a rastreabilidade das orientações académicas.
+
+### Trabalho realizado
+
+Foi elaborada a versão preliminar do modelo relacional, com oito tabelas, dicionário de dados, chaves, restrições referenciais, regras transacionais e análise das opções de normalização. Foram produzidas duas vistas gráficas complementares, com fonte editável em Draw.io e exportações SVG e PNG. Foi acrescentada uma síntese das regras de avaliação de DAM e atualizada a referência correspondente nas normas de desenvolvimento.
+
+### Decisões
+
+Mantêm-se as entidades do modelo conceptual, a separação de credenciais, o histórico de eventos, a projeção de estado e os alertas individuais. Propõe-se impedir a reatribuição de dispositivos removidos no âmbito inicial, mediante um atributo de ciclo de vida, até existir uma política de transferência e isolamento do histórico. A opção constitui um refinamento sujeito a revisão. Prevê-se a validação de operações críticas em transações no backend. A síntese académica distingue os requisitos de avaliação das escolhas técnicas e não substitui o documento original.
+
+### Validação documental
+
+- [ ] Rever a correspondência entre as oito tabelas, as cardinalidades e as regras de negócio.
+- [ ] Confirmar a abertura e legibilidade das duas vistas no Draw.io.
+- [ ] Rever as restrições de integridade, a política de remoção e as opções de normalização.
+- [ ] Confirmar as referências académicas e registar o resultado da revisão.
+
+Não foram criadas tabelas nem executados testes de persistência. A validação documental permanece por registar.
+
+### Limitações e próximos passos
+
+Continuam em aberto a política de transferência de propriedade, a ordenação da telemetria, os domínios dos eventos, a validade das credenciais e a gestão de sessões. A próxima etapa consiste na especificação do contrato REST. A discussão da identidade visual global precederá a escolha definitiva do logótipo, cores e tipografia.

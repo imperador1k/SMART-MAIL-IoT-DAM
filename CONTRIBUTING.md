@@ -2,7 +2,9 @@
 
 ## Orientações técnicas e académicas
 
-O desenvolvimento deve respeitar as regras de avaliação e os conteúdos lecionados em Desenvolvimento de Aplicações Móveis. Privilegiam-se soluções simples, coerentes com o problema e justificadas tecnicamente, recorrendo a Kotlin, XML e Data Binding. Tecnologias complementares devem ser fundamentadas. Não é autorizada a utilização de Firebase ou equivalente no âmbito de DAM.
+O desenvolvimento deve respeitar as [regras de avaliação de DAM](docs/references/dam-assessment-rules.md) e os conteúdos lecionados em Desenvolvimento de Aplicações Móveis. A síntese identifica a fonte documental original e estabelece a correspondência entre as exigências académicas e as funcionalidades previstas. A rastreabilidade detalhada encontra-se na [especificação de requisitos](docs/02-requirements.md).
+
+Privilegiam-se soluções simples, coerentes com o problema e justificadas tecnicamente, recorrendo a Kotlin, XML e Data Binding. Tecnologias complementares devem ser fundamentadas. Não é autorizada a utilização de Firebase ou equivalente no âmbito de DAM.
 
 ## Convenções de escrita e código
 

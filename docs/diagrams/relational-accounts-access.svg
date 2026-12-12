@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#526b80"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#17344a" text-anchor="start">Contas, propriedade e autorizações</text>
+<text x="40" y="74" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#53677a" text-anchor="start">SMART-MAIL-IoT | Modelo relacional preliminar | FK → chave referenciada</text>
+<rect x="40" y="100" width="310" height="198" rx="4" fill="#fff" stroke="#7891a4" stroke-width="1.5"/><rect x="40" y="100" width="310" height="34" rx="3" fill="#17344a"/><rect x="40" y="134" width="310" height="24" fill="#e8f0f4"/>
+<text x="52" y="123" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="start">users</text>
+<text x="52" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="start">Atributo</text>
+<text x="338" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="end">Chave</text>
+<line x1="40" y1="158" x2="350" y2="158" stroke="#d5dfe6"/>
+<text x="52" y="177" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">user_id</text>
+<text x="338" y="177" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#526b80" text-anchor="end">PK</text>
+<line x1="40" y1="186" x2="350" y2="186" stroke="#d5dfe6"/>
+<text x="52" y="205" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">name</text>
+<text x="338" y="205" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="40" y1="214" x2="350" y2="214" stroke="#d5dfe6"/>
+<text x="52" y="233" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">email</text>
+<text x="338" y="233" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">UQ</text>
+<line x1="40" y1="242" x2="350" y2="242" stroke="#d5dfe6"/>
+<text x="52" y="261" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">password_hash</text>
+<text x="338" y="261" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="40" y1="270" x2="350" y2="270" stroke="#d5dfe6"/>
+<text x="52" y="289" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">created_at</text>
+<text x="338" y="289" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<rect x="465" y="100" width="310" height="310" rx="4" fill="#fff" stroke="#7891a4" stroke-width="1.5"/><rect x="465" y="100" width="310" height="34" rx="3" fill="#17344a"/><rect x="465" y="134" width="310" height="24" fill="#e8f0f4"/>
+<text x="477" y="123" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="start">devices</text>
+<text x="477" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="start">Atributo</text>
+<text x="763" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="end">Chave</text>
+<line x1="465" y1="158" x2="775" y2="158" stroke="#d5dfe6"/>
+<text x="477" y="177" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_id</text>
+<text x="763" y="177" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#526b80" text-anchor="end">PK</text>
+<line x1="465" y1="186" x2="775" y2="186" stroke="#d5dfe6"/>
+<text x="477" y="205" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">public_identifier</text>
+<text x="763" y="205" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">UQ</text>
+<line x1="465" y1="214" x2="775" y2="214" stroke="#d5dfe6"/>
+<text x="477" y="233" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_type</text>
+<text x="763" y="233" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="465" y1="242" x2="775" y2="242" stroke="#d5dfe6"/>
+<text x="477" y="261" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">name</text>
+<text x="763" y="261" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="465" y1="270" x2="775" y2="270" stroke="#d5dfe6"/>
+<text x="477" y="289" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">latitude</text>
+<text x="763" y="289" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="465" y1="298" x2="775" y2="298" stroke="#d5dfe6"/>
+<text x="477" y="317" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">longitude</text>
+<text x="763" y="317" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="465" y1="326" x2="775" y2="326" stroke="#d5dfe6"/>
+<text x="477" y="345" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">created_at</text>
+<text x="763" y="345" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="465" y1="354" x2="775" y2="354" stroke="#d5dfe6"/>
+<text x="477" y="373" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">owner_id</text>
+<text x="763" y="373" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">FK, opcional</text>
+<line x1="465" y1="382" x2="775" y2="382" stroke="#d5dfe6"/>
+<text x="477" y="401" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">retired_at</text>
+<text x="763" y="401" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<rect x="40" y="430" width="310" height="254" rx="4" fill="#fff" stroke="#7891a4" stroke-width="1.5"/><rect x="40" y="430" width="310" height="34" rx="3" fill="#17344a"/><rect x="40" y="464" width="310" height="24" fill="#e8f0f4"/>
+<text x="52" y="453" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="start">device_accesses</text>
+<text x="52" y="481" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="start">Atributo</text>
+<text x="338" y="481" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="end">Chave</text>
+<line x1="40" y1="488" x2="350" y2="488" stroke="#d5dfe6"/>
+<text x="52" y="507" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">access_id</text>
+<text x="338" y="507" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#526b80" text-anchor="end">PK</text>
+<line x1="40" y1="516" x2="350" y2="516" stroke="#d5dfe6"/>
+<text x="52" y="535" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">user_id</text>
+<text x="338" y="535" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">FK</text>
+<line x1="40" y1="544" x2="350" y2="544" stroke="#d5dfe6"/>
+<text x="52" y="563" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_id</text>
+<text x="338" y="563" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">FK</text>
+<line x1="40" y1="572" x2="350" y2="572" stroke="#d5dfe6"/>
+<text x="52" y="591" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">granted_at</text>
+<text x="338" y="591" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="40" y1="600" x2="350" y2="600" stroke="#d5dfe6"/>
+<text x="52" y="619" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">valid_from</text>
+<text x="338" y="619" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="40" y1="628" x2="350" y2="628" stroke="#d5dfe6"/>
+<text x="52" y="647" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">valid_until</text>
+<text x="338" y="647" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="40" y1="656" x2="350" y2="656" stroke="#d5dfe6"/>
+<text x="52" y="675" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">revoked_at</text>
+<text x="338" y="675" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<rect x="890" y="100" width="310" height="254" rx="4" fill="#fff" stroke="#7891a4" stroke-width="1.5"/><rect x="890" y="100" width="310" height="34" rx="3" fill="#17344a"/><rect x="890" y="134" width="310" height="24" fill="#e8f0f4"/>
+<text x="902" y="123" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="start">activation_credentials</text>
+<text x="902" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="start">Atributo</text>
+<text x="1188" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="end">Chave</text>
+<line x1="890" y1="158" x2="1200" y2="158" stroke="#d5dfe6"/>
+<text x="902" y="177" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">activation_credential_id</text>
+<text x="1188" y="177" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#526b80" text-anchor="end">PK</text>
+<line x1="890" y1="186" x2="1200" y2="186" stroke="#d5dfe6"/>
+<text x="902" y="205" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_id</text>
+<text x="1188" y="205" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">FK</text>
+<line x1="890" y1="214" x2="1200" y2="214" stroke="#d5dfe6"/>
+<text x="902" y="233" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">credential_verifier</text>
+<text x="1188" y="233" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="890" y1="242" x2="1200" y2="242" stroke="#d5dfe6"/>
+<text x="902" y="261" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">issued_at</text>
+<text x="1188" y="261" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="890" y1="270" x2="1200" y2="270" stroke="#d5dfe6"/>
+<text x="902" y="289" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">expires_at</text>
+<text x="1188" y="289" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="890" y1="298" x2="1200" y2="298" stroke="#d5dfe6"/>
+<text x="902" y="317" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">consumed_at</text>
+<text x="1188" y="317" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="890" y1="326" x2="1200" y2="326" stroke="#d5dfe6"/>
+<text x="902" y="345" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">revoked_at</text>
+<text x="1188" y="345" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<rect x="890" y="430" width="310" height="226" rx="4" fill="#fff" stroke="#7891a4" stroke-width="1.5"/><rect x="890" y="430" width="310" height="34" rx="3" fill="#17344a"/><rect x="890" y="464" width="310" height="24" fill="#e8f0f4"/>
+<text x="902" y="453" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="start">device_credentials</text>
+<text x="902" y="481" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="start">Atributo</text>
+<text x="1188" y="481" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#526b80" text-anchor="end">Chave</text>
+<line x1="890" y1="488" x2="1200" y2="488" stroke="#d5dfe6"/>
+<text x="902" y="507" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_credential_id</text>
+<text x="1188" y="507" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#526b80" text-anchor="end">PK</text>
+<line x1="890" y1="516" x2="1200" y2="516" stroke="#d5dfe6"/>
+<text x="902" y="535" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">device_id</text>
+<text x="1188" y="535" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">FK</text>
+<line x1="890" y1="544" x2="1200" y2="544" stroke="#d5dfe6"/>
+<text x="902" y="563" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">credential_verifier</text>
+<text x="1188" y="563" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="890" y1="572" x2="1200" y2="572" stroke="#d5dfe6"/>
+<text x="902" y="591" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">issued_at</text>
+<text x="1188" y="591" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end"></text>
+<line x1="890" y1="600" x2="1200" y2="600" stroke="#d5dfe6"/>
+<text x="902" y="619" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">expires_at</text>
+<text x="1188" y="619" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<line x1="890" y1="628" x2="1200" y2="628" stroke="#d5dfe6"/>
+<text x="902" y="647" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#17344a" text-anchor="start">revoked_at</text>
+<text x="1188" y="647" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="end">opcional</text>
+<polyline points="465,185 350,185" fill="none" stroke="#526b80" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="374.0" y="157" width="62.0" height="17" fill="white" rx="3"/>
+<text x="405" y="170" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="middle">owner_id</text>
+<polyline points="195,430 195,298" fill="none" stroke="#526b80" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="182.25" y="352" width="55.5" height="17" fill="white" rx="3"/>
+<text x="210" y="365" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="middle">user_id</text>
+<polyline points="350,500 410,500 410,335 465,335" fill="none" stroke="#526b80" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="366.75" y="467" width="68.5" height="17" fill="white" rx="3"/>
+<text x="401" y="480" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="middle">device_id</text>
+<polyline points="890,190 775,190" fill="none" stroke="#526b80" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="800.75" y="162" width="68.5" height="17" fill="white" rx="3"/>
+<text x="835" y="175" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="middle">device_id</text>
+<polyline points="890,510 825,510 825,338 775,338" fill="none" stroke="#526b80" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="795.75" y="472" width="68.5" height="17" fill="white" rx="3"/>
+<text x="830" y="485" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#526b80" text-anchor="middle">device_id</text>
+<text x="40" y="742" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#53677a" text-anchor="start">PK chave primária   |   FK chave estrangeira   |   UQ unicidade   |   FK* referência composta ao evento e dispositivo</text>
+</svg>
