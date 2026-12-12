@@ -118,3 +118,30 @@ Não foram realizadas alterações ao código, testes de execução ou implanta�
 ### Limitações e próximos passos
 
 O alojamento, o contrato da API, a política de remoção e transferência, a gestão detalhada de sessão, o provisionamento de dispositivos e a integração Java/Python permanecem por definir. A etapa seguinte consiste na modelação conceptual dos dados e validação das cardinalidades e regras de negócio.
+
+## 12 de dezembro de 2026 | Modelo conceptual de dados
+
+### Objetivo
+
+Representar as entidades, os atributos e as relações necessárias ao funcionamento da aplicação, preparando a transformação para o modelo relacional.
+
+### Trabalho realizado
+
+Foi elaborado o modelo conceptual preliminar segundo a notação de Chen, organizado em duas vistas complementares. Foram identificadas oito entidades e dez relações, descritos os atributos e estabelecidas cardinalidades de participação. O modelo foi relacionado com os requisitos, os casos de uso e a arquitetura definidos anteriormente. Foram produzidos o ficheiro editável em Draw.io e as exportações SVG e PNG.
+
+### Decisões
+
+A propriedade atual é distinta das autorizações de acesso. As credenciais de ativação são independentes das credenciais de autenticação dos dispositivos. O histórico de eventos distingue-se do último estado conhecido. Cada alerta possui um destinatário individual e pode existir sem evento IoT associado. A identidade digital do utilizador permanece uma extensão P3. A política de transferência de propriedade e a visibilidade histórica continuam por consolidar.
+
+### Validação documental
+
+- [ ] Rever as entidades, atributos e cardinalidades com a especificação de requisitos e os casos de uso.
+- [ ] Analisar os cenários de conta sem dispositivos, associação, revogação, evento reenviado e alertas individuais.
+- [ ] Confirmar a abertura e legibilidade das duas páginas no Draw.io.
+- [ ] Registar as alterações e os resultados efetivos da revisão.
+
+Não foram criadas tabelas nem realizadas operações de persistência nesta etapa. A validação documental permanece por registar.
+
+### Limitações e próximos passos
+
+A transferência de propriedade, a visibilidade histórica, a ordenação dos eventos e as políticas de credenciais e sessão carecem de definição. A etapa seguinte consiste na transformação do modelo conceptual para o modelo relacional, incluindo chaves primárias, chaves estrangeiras, restrições de integridade e análise da normalização.
