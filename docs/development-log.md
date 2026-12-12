@@ -172,3 +172,30 @@ Não foram criadas tabelas nem executados testes de persistência. A validação
 ### Limitações e próximos passos
 
 Continuam em aberto a política de transferência de propriedade, a ordenação da telemetria, os domínios dos eventos, a validade das credenciais e a gestão de sessões. A próxima etapa consiste na especificação do contrato REST. A discussão da identidade visual global precederá a escolha definitiva do logótipo, cores e tipografia.
+
+## 12 de dezembro de 2026 | Especificação do contrato REST
+
+### Objetivo
+
+Definir a comunicação entre a aplicação Android, o backend e o simulador IoT, assegurando a correspondência com os requisitos, os casos de uso e o modelo relacional.
+
+### Trabalho realizado
+
+Foi elaborada a versão preliminar do contrato REST, com catálogo de 18 operações, representações JSON ilustrativas, convenções de comunicação, permissões, tratamento de erros e critérios de validação. Foram diferenciados os mecanismos de autenticação de utilizadores e equipamentos, especificados os pedidos de associação e gestão de acessos e descrita a ingestão de eventos com deduplicação e atualização consistente do estado.
+
+### Decisões
+
+Propõe-se o prefixo de versão `/api/v1`, autenticação JWT de curta duração inicialmente em memória, credenciais independentes para equipamentos e observações completas dos sensores para evitar ambiguidades na projeção de estado. Mantém-se a autonomia face à blockchain. A política de remoção e a renovação de autorizações expiradas carecem de conciliação com os documentos anteriores. Os limites de validação e os limiares de alertas são propostas a confirmar. A exploração criativa da identidade visual conduziu à seleção de um monograma geométrico S/M, a formalizar na etapa seguinte.
+
+### Validação documental
+
+- [ ] Rever a correspondência das operações com os requisitos e o modelo de dados.
+- [ ] Rever os formatos de pedidos e respostas, as permissões e os casos de erro.
+- [ ] Conciliar as regras de remoção, renovação de autorizações e visibilidade histórica.
+- [ ] Registar as decisões e os resultados efetivos da revisão.
+
+Não foram implementados endpoints, executadas operações SQL nem realizados testes de comunicação nesta etapa. A preparação documental contou com assistência de IA.
+
+### Limitações e próximos passos
+
+O endereço de alojamento, os limiares dos alertas, as políticas de sessão e de provisionamento permanecem em aberto. A próxima etapa consiste em formalizar a identidade visual e preparar os recursos gráficos, seguida da prototipagem da interface.
