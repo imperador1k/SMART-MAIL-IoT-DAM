@@ -199,3 +199,29 @@ Não foram implementados endpoints, executadas operações SQL nem realizados te
 ### Limitações e próximos passos
 
 O endereço de alojamento, os limiares dos alertas, as políticas de sessão e de provisionamento permanecem em aberto. A próxima etapa consiste em formalizar a identidade visual e preparar os recursos gráficos, seguida da prototipagem da interface.
+
+## 14 de dezembro de 2026 | Identidade visual e recursos gráficos
+
+### Objetivo
+
+Consolidar a identidade visual comum às componentes do SMART-MAIL-IoT e preparar recursos gráficos editáveis para a futura prototipagem e implementação.
+
+### Trabalho realizado
+
+Foi documentada a direção visual selecionada em 12 de dezembro de 2026, preservando a prancha de referência. Foram reconstruídos, com assistência de IA, o monograma isométrico S/M e o lettering, incluindo as diferenças entre os dois A. Foram produzidas variantes planas claras, escuras e monocromáticas em SVG e PNG, o símbolo isolado, ícones quadrados e camadas de referência para o ícone adaptativo. Foi elaborada a versão preliminar do manual de identidade visual.
+
+### Decisões
+
+Mantém-se a grafia SMART-MAIL-IoT, sem slogan, e a paleta institucional grafite, esmeralda, verde luminoso e branco neutro. A adaptação plana recorre a tons auxiliares para distinguir os planos do símbolo. Prevê-se uma interface escura com superfícies neutras e acentos verdes. A tipografia funcional, os componentes de interface e as normas de contraste serão definidos durante a prototipagem.
+
+### Validação documental e gráfica
+
+- [x] Validar a estrutura XML dos recursos SVG e gerar as exportações PNG.
+- [x] Inspecionar visualmente a prancha de variantes renderizadas.
+- [ ] Rever a fidelidade gráfica e abrir os recursos numa ferramenta de edição vetorial.
+- [ ] Confirmar a legibilidade em tamanhos reduzidos e o recorte dos ícones no ambiente Android.
+- [ ] Validar os contrastes da futura interface e registar os resultados.
+
+### Limitações e próximos passos
+
+Os contornos são uma reconstrução da referência raster, não os ficheiros vetoriais originais. A aplicação dos recursos ao equipamento físico e a configuração do ícone adaptativo ainda não foram testadas. Não foram alterados ficheiros da aplicação nem implementadas funcionalidades. A próxima etapa consiste na definição dos fluxos de navegação, wireframes e protótipos da interface.
