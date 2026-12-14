@@ -225,3 +225,29 @@ Mantém-se a grafia SMART-MAIL-IoT, sem slogan, e a paleta institucional grafite
 ### Limitações e próximos passos
 
 Os contornos são uma reconstrução da referência raster, não os ficheiros vetoriais originais. A aplicação dos recursos ao equipamento físico e a configuração do ícone adaptativo ainda não foram testadas. Não foram alterados ficheiros da aplicação nem implementadas funcionalidades. A próxima etapa consiste na definição dos fluxos de navegação, wireframes e protótipos da interface.
+
+## 14 de dezembro de 2026 | Conceção da interface e prototipagem
+
+### Objetivo
+
+Definir a organização visual e os fluxos de utilização da aplicação, relacionando os ecrãs com os requisitos, os casos de uso e o contrato REST.
+
+### Trabalho realizado
+
+Foram produzidas 35 vistas e estados por tema, em 70 recursos SVG, duas pranchas de apresentação e um protótipo HTML autónomo de navegação. A documentação regista as opções de interface, os percursos essenciais, os estados alternativos e a rastreabilidade. Foram reutilizados os elementos gráficos da identidade visual, com assistência de IA na preparação dos protótipos.
+
+### Decisões
+
+Adota-se como referência uma navegação inferior com Início, Histórico, Alertas e Perfil. O tema escuro utiliza superfícies grafite neutras e acentos verdes. A informação académica permanece disponível antes da autenticação. As vistas de proprietário e convidado distinguem as ações autorizadas. Não são apresentadas como disponíveis as funcionalidades condicionadas de integração com blockchain, abertura remota, biometria ou notificações push.
+
+### Validação do protótipo
+
+- [x] Verificar a estrutura XML das vistas SVG e renderizar as pranchas principais.
+- [x] Ensaiar a navegação de referência no Chromium através do carregamento direto do conteúdo HTML, incluindo registo, conta vazia, associação, consulta como convidado, gestão de acessos, cancelamento de revogação, tema e erro de rede.
+- [ ] Rever a proposta visual e os fluxos de utilização.
+- [ ] Confirmar a abertura local do HTML e a importação dos SVG na ferramenta de prototipagem.
+- [ ] Consolidar as decisões em aberto antes da implementação.
+
+### Limitações e próximos passos
+
+Os campos são ilustrativos e os cliques não executam operações reais. Não foram implementados layouts Android, endpoints, persistência nem integração de hardware. A política do navegador de ensaio impediu a abertura direta do ficheiro local; o conteúdo foi testado no Chromium. Os testes de acessibilidade, dispositivos, sessão e permissões reais permanecem pendentes. A etapa seguinte consiste na revisão de coerência e na preparação da configuração técnica inicial, após validação da conceção.
